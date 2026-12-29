@@ -51,4 +51,4 @@ record stays `review`/`related_or_uncertain` and is not published. Missing value
 - `submission/run-report-1000.json`: runtime, requests (5,982 for 1,000 companies), validation checks (`zero_silent_drops`, terminal states)
 - `docs/ROADMAP.md`: next versions (NAV job-feed hiring index, dated company-site activity)
 
-Tests: `uv run --with pytest pytest -q` (104 passed, 5 subtests).
+Tests: `uv run --with pytest pytest -q` (119 passed, 5 subtests).
